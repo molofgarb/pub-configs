@@ -13,11 +13,11 @@
         "command": "-extension.vim_ctrl+a",
         "when": "editorTextFocus && vim.active && vim.use<C-a> && !inDebugRepl"
     },
-    {
-        "key": "ctrl+c",
-        "command": "-extension.vim_ctrl+c",
-        "when": "editorTextFocus && vim.active && vim.overrideCtrlC && vim.use<C-c> && !inDebugRepl"
-    },
+    // {
+    //     "key": "ctrl+c",
+    //     "command": "-extension.vim_ctrl+c",
+    //     "when": "editorTextFocus && vim.active && vim.overrideCtrlC && vim.use<C-c> && !inDebugRepl"
+    // },
     {
         "key": "ctrl+v",
         "command": "-extension.vim_ctrl+v",
@@ -60,7 +60,8 @@
     },
     {
         "key": "ctrl+c",
-        "command": "workbench.action.terminal.copyAndClearSelection"
+        "command": "workbench.action.terminal.copyAndClearSelection",
+        "when": "terminalFocus"
     },
     {
         "key": "ctrl+shift+c",
@@ -112,5 +113,30 @@
     {
         "key": "alt+a",
         "command": "extension.vim_ctrl+a"
+    },
+    {
+        "key": "ctrl+c",
+        "command": "-extension.vim_ctrl+c",
+        "when": "editorTextFocus && vim.active && vim.overrideCtrlC && vim.use<C-c> && !inDebugRepl"
+    },
+    {
+        "key": "ctrl+k ctrl+end",
+        "command": "workbench.action.closeEditorsToTheRight"
+    },
+    {
+        "key": "ctrl+k ctrl+delete",
+        "command": "workbench.action.closeOtherEditors"
+    },
+    {
+        "key": "ctrl+k ctrl+enter",
+        "command": "workbench.action.focusWindow"
+    },
+    {
+        "key": "ctrl+k ctrl+enter",
+        "command": "workbench.action.keepEditor"
+    },
+    {
+        "key": "ctrl+k enter",
+        "command": "-workbench.action.keepEditor"
     },
 ]

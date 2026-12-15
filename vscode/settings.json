@@ -62,5 +62,6 @@
     "yaml.format.bracketSpacing": false,
     "todo-tree.ripgrep.ripgrep": "/usr/bin/rg",
     "workbench.editor.focusRecentEditorAfterClose": false,
-    "todo-tree.filtering.includeHiddenFiles": true
+    "todo-tree.filtering.includeHiddenFiles": true,
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
 }
